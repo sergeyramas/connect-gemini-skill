@@ -1,0 +1,5 @@
+theme: jekyll-theme-cayman
+title: "Connect Gemini to Claude Code — Gemini CLI connector skill"
+description: "Wire Google's Gemini CLI into Claude Code as a second AI model: /gemini ask, /gemini-review code review, and a gemini subagent for Google-grounded search and huge-context analysis."
+plugins:
+  - jekyll-seo-tag
